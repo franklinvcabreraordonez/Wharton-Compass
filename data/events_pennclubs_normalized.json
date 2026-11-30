@@ -1,63 +1,5 @@
 [
  {
-  "id": "pcevent-6069-5079",
-  "type": "event",
-  "kind": "event",
-  "title": "Target Archery Practice",
-  "summary": "Hosted by Society for Creative Anachronism at Penn. (walking distance from the Regional Rail) 320 North Ave, Secane, PA 19018, USA Open practice for anyone interested in archery. No experience is required, training can be provided and loane",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-11-29T12:30:00-05:00",
-  "end": "2026-11-29T14:30:00-05:00",
-  "location": null,
-  "organizer": "Society for Creative Anachronism at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-11-29",
-  "event_type": "Other"
- },
- {
-  "id": "pcevent-6023-5012",
-  "type": "event",
-  "kind": "meeting",
-  "title": "UA General Body Meeting #1",
-  "summary": "Hosted by Undergraduate Assembly (UA). Our first GBM will be on Sunday, August 30th at 8:00pm in JMHH 370. Attendance is open to members of the public!",
-  "interests": [
-   "arts"
-  ],
-  "activities": [
-   "social_events"
-  ],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-11-29T19:00:00-05:00",
-  "end": "2026-11-29T21:00:00-05:00",
-  "location": "JMHH 370",
-  "organizer": "Undergraduate Assembly (UA)",
-  "club_code": "undergraduate-assembly-ua",
-  "url": "https://pennclubs.com/club/undergraduate-assembly-ua",
-  "source": "pennclubs",
-  "updated": "2026-11-29",
-  "event_type": "GBM"
- },
- {
   "id": "pcevent-6061-5051",
   "type": "event",
   "kind": "event",
@@ -83,7 +25,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -110,7 +52,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -137,7 +79,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -164,7 +106,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -194,7 +136,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -223,7 +165,7 @@
   "club_code": "society-of-hispanic-professional-engineers",
   "url": "https://pennclubs.com/club/society-of-hispanic-professional-engineers",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "GBM"
  },
  {
@@ -250,7 +192,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -277,7 +219,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -304,7 +246,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "event_type": "Other"
  },
  {
@@ -331,7 +273,34 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
+  "event_type": "Other"
+ },
+ {
+  "id": "pcevent-6069-5082",
+  "type": "event",
+  "kind": "event",
+  "title": "Target Archery Practice",
+  "summary": "Hosted by Society for Creative Anachronism at Penn. (walking distance from the Regional Rail) 320 North Ave, Secane, PA 19018, USA Open practice for anyone interested in archery. No experience is required, training can be provided and loane",
+  "interests": [],
+  "activities": [],
+  "commitment": "unknown",
+  "beginner_friendly": "unknown",
+  "keywords": [],
+  "tags": [],
+  "category": null,
+  "is_wharton": false,
+  "accepting_members": false,
+  "member_count": 0,
+  "favorite_count": 0,
+  "start": "2026-12-20T12:30:00-05:00",
+  "end": "2026-12-20T14:30:00-05:00",
+  "location": null,
+  "organizer": "Society for Creative Anachronism at Penn",
+  "club_code": "society-for-creative-anachronism",
+  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
+  "source": "pennclubs",
+  "updated": "2026-11-30",
   "event_type": "Other"
  }
 ]

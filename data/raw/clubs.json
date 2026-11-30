@@ -3614,56 +3614,56 @@
     ]
   },
   {
-    "accepting_members": true,
+    "accepting_members": false,
     "active": true,
     "address": "",
-    "application_required": 4,
+    "application_required": 5,
     "appointment_needed": false,
     "approved": true,
     "available_virtually": false,
     "code": "sic",
     "email": "Hidden",
-    "enables_subscription": false,
-    "favorite_count": 1312,
+    "enables_subscription": true,
+    "favorite_count": 1509,
     "founded": "2007-09-01",
-    "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/be6f466808cf4810a2263930b0fef054.png",
+    "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/sic.png",
     "is_favorite": false,
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": true,
-    "membership_count": 39,
+    "membership_count": 66,
     "recruiting_cycle": 4,
     "name": "The Social Impact Consulting Group [SIC]",
     "size": 3,
     "subtitle": "The Social Impact Consulting Group works to address the significant challenges facing organizations with social missions. We work with clients around the globe, but take particular pride in our local engagements.",
     "tags": [
       {
-        "id": 3,
-        "name": "Social"
+        "id": 24,
+        "name": "Business"
       },
       {
         "id": 9,
         "name": "Consulting"
       },
       {
-        "id": 13,
-        "name": "Pre-professional"
+        "id": 60,
+        "name": "Community Service"
       },
       {
-        "id": 20,
-        "name": "Mentorship"
-      },
-      {
-        "id": 24,
-        "name": "Business"
+        "id": 3,
+        "name": "Social"
       },
       {
         "id": 58,
         "name": "Academic"
       },
       {
-        "id": 60,
-        "name": "Community Service"
+        "id": 20,
+        "name": "Mentorship"
+      },
+      {
+        "id": 13,
+        "name": "Pre-professional"
       }
     ]
   },
@@ -10464,27 +10464,19 @@
     "code": "taekwondo-club-wtf",
     "email": "Hidden",
     "enables_subscription": true,
-    "favorite_count": 83,
+    "favorite_count": 100,
     "founded": null,
-    "image_url": null,
+    "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/taekwondo-club-wtf.png",
     "is_favorite": false,
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": false,
-    "membership_count": 11,
+    "membership_count": 47,
     "recruiting_cycle": 5,
-    "name": "Taekwondo Club (World Taekwondo) at Penn",
+    "name": "Taekwondo at Penn",
     "size": 2,
-    "subtitle": "Penn Taekwondo Club is a World Taekwondo and Olympic-style Taekwondo club that welcomes students of all levels and competes in an intercollegiate league.",
+    "subtitle": "Taekwondo at Penn is a World Taekwondo and Olympic-style Taekwondo club that welcomes students of all levels and competes in an intercollegiate league.",
     "tags": [
-      {
-        "id": 38,
-        "name": "Competitive"
-      },
-      {
-        "id": 64,
-        "name": "Cultural"
-      },
       {
         "id": 68,
         "name": "Recreation"
@@ -10492,6 +10484,14 @@
       {
         "id": 53,
         "name": "Club Sports"
+      },
+      {
+        "id": 64,
+        "name": "Cultural"
+      },
+      {
+        "id": 38,
+        "name": "Competitive"
       }
     ]
   },
@@ -11894,14 +11894,14 @@
     "code": "mens-club-ultimate-frisbee",
     "email": "Hidden",
     "enables_subscription": true,
-    "favorite_count": 89,
-    "founded": null,
+    "favorite_count": 95,
+    "founded": "1976-09-01",
     "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/bee2031b71bd4932b2038128f496051b.png",
     "is_favorite": false,
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": false,
-    "membership_count": 68,
+    "membership_count": 69,
     "recruiting_cycle": 4,
     "name": "Men's Club Ultimate Frisbee",
     "size": 2,

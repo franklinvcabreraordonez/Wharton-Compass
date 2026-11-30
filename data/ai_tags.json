@@ -12366,5 +12366,30 @@
     ],
     "summary": "Promote conservative values through speaker events, grassroots campaign initiatives, and social gatherings for Penn students.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "pre-dental-minority-society": {
+    "interests": [
+      "health",
+      "science",
+      "culture"
+    ],
+    "activities": [
+      "career_prep",
+      "mentorship"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "pre-dental",
+      "dentistry",
+      "dental school",
+      "pre-professional",
+      "minority society",
+      "mentorship"
+    ],
+    "summary": "Pre-Dental Minority Society supports and empowers students pursuing dentistry by providing mentorship, panels, and academic resources focused on underrepresented groups.",
+    "model": "gemini-3.5-flash-lite"
   }
 }
