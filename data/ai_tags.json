@@ -12391,5 +12391,73 @@
     ],
     "summary": "Pre-Dental Minority Society supports and empowers students pursuing dentistry by providing mentorship, panels, and academic resources focused on underrepresented groups.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "pdm-runs": {
+    "interests": [
+      "sports",
+      "health"
+    ],
+    "activities": [
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "running",
+      "running club",
+      "exercise",
+      "oral cancer 5k",
+      "dentistry running"
+    ],
+    "summary": "Members connect through a shared love of running, exercise together to relieve stress, and participate in the Philadelphia Oral Cancer 5k.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "penn-nurses-for-sexual-and-reproductive-health": {
+    "interests": [
+      "health",
+      "policy",
+      "impact"
+    ],
+    "activities": [
+      "advocacy",
+      "learning_workshops"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "reproductive health",
+      "nursing students",
+      "sexual health",
+      "healthcare advocacy",
+      "reproductive rights"
+    ],
+    "summary": "Nursing students work to promote sexual health and reproductive rights through advocacy, activism, education, and training.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "penn-carey-law-brazilian-association": {
+    "interests": [
+      "culture",
+      "policy"
+    ],
+    "activities": [
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "brazilian association",
+      "penn law",
+      "brazilian culture",
+      "international conversations",
+      "global legal issues"
+    ],
+    "summary": "Members connect the Penn Law community with Brazil, promote Brazilian culture, and discuss global legal issues.",
+    "model": "gemini-3.5-flash-lite"
   }
 }

@@ -9142,5 +9142,47 @@
     "target_schools": [],
     "student_types": [],
     "website": "https://linktr.ee/upennpdms"
+  },
+  "pdm-runs": {
+    "name": "PDM Runs",
+    "description": "The PDM Running Club strives to cultivate a welcoming environment where students can connect through their love for or interest in running, as well as provide the opportunity to release stress through exercise. We hope to connect our love for dentistry and running by participating in the Philadelphia Oral Cancer 5k annually.",
+    "how_to_get_involved": "Join our groupme!",
+    "signature_events": "",
+    "category": "SPORTS & RECREATIONAL",
+    "classification": "Graduate",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": null
+  },
+  "penn-nurses-for-sexual-and-reproductive-health": {
+    "name": "Nursing Students for Sexual and Reproductive Health at Penn (NSRH)",
+    "description": "NSRH is a collaborative, nationwide organization that works to promote sexual health and reproductive rights through advocacy, activism, provider education and training. NSRH welcomes any undergraduate, graduate, or doctoral level nursing student who is interested in ensuring that nurses are fully trained to meet the reproductive health care needs of patients and their families.",
+    "how_to_get_involved": "Follow our Instagram @nsrhupenn and look out for events and ways to get involved.",
+    "signature_events": "",
+    "category": "ACADEMIC & PRE-PROFESSIONAL",
+    "classification": "Undergraduate",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "https://www.nursing.upenn.edu/nurses-for-sexual-and-reproductive-health/"
+  },
+  "penn-carey-law-brazilian-association": {
+    "name": "Penn Carey Law Brazilian Association",
+    "description": "We are a Student Organization at Penn. Our goal is to strengthen connections between the Penn Law community and Brazil, while also engaging in broader international conversations and promoting our rich Brazilian culture. We aim to facilitate meaningful exchanges between students, scholars, legal professionals, and the broader community to discuss global legal issues, with a focus on incorporating insights from the Brazilian legal perspective.",
+    "how_to_get_involved": "If you'd like to become a member and support our association, please send us a message. We'd love to have you participate in our events!",
+    "signature_events": "",
+    "category": "CULTURAL & INTERNATIONAL",
+    "classification": "Graduate open",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": null
   }
 }
