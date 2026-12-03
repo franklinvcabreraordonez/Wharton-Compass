@@ -1,61 +1,5 @@
 [
  {
-  "id": "pcevent-6061-5051",
-  "type": "event",
-  "kind": "event",
-  "title": "Arts & Crafts Hangout",
-  "summary": "Hosted by Society for Creative Anachronism at Penn. In the Fall semester, A&S hangouts will be in the 1st floor seminar room of Fisher Fine Arts Library on alternate Wednesdays, from 7-9pm. Bring a project, borrow a project, make a thing, r",
-  "interests": [
-   "arts"
-  ],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-02T18:00:00-05:00",
-  "end": "2026-12-02T20:00:00-05:00",
-  "location": null,
-  "organizer": "Society for Creative Anachronism at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-02",
-  "event_type": "Other"
- },
- {
-  "id": "pcevent-6067-5063",
-  "type": "event",
-  "kind": "event",
-  "title": "rideshare to rapier combat practice",
-  "summary": "Hosted by Society for Creative Anachronism at Penn. Come join us to play with swords! We're in Creighton Hall in the rear of The Reformation Lutheran Church (102 W. Rose Tree Rd., Media, PA 19063) Suggested Donation is $3. Please park on th",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-02T18:00:00-05:00",
-  "end": "2026-12-02T21:00:00-05:00",
-  "location": "Media, PA",
-  "organizer": "Society for Creative Anachronism at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-02",
-  "event_type": "Other"
- },
- {
   "id": "pcevent-6068-5071",
   "type": "event",
   "kind": "event",
@@ -79,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -106,7 +50,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -136,7 +80,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -165,7 +109,7 @@
   "club_code": "society-of-hispanic-professional-engineers",
   "url": "https://pennclubs.com/club/society-of-hispanic-professional-engineers",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "GBM"
  },
  {
@@ -192,7 +136,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -219,7 +163,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -246,7 +190,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -273,7 +217,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  },
  {
@@ -300,7 +244,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "event_type": "Other"
  }
 ]
