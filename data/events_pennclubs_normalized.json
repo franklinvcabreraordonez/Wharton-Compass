@@ -1,32 +1,5 @@
 [
  {
-  "id": "pcevent-6068-5071",
-  "type": "event",
-  "kind": "event",
-  "title": "Thrown Weapons Practice (off campus)",
-  "summary": "Hosted by Creative Historical Arts Recreation Team at Penn. (walking distance from the Regional Rail) 320 North Ave, Secane, PA 19018, USA Open practice for anyone interested in thrown weapons: axes, knives, spears and plumbata. All are wel",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-06T10:00:00-05:00",
-  "end": "2026-12-06T12:00:00-05:00",
-  "location": null,
-  "organizer": "Creative Historical Arts Recreation Team at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-05",
-  "event_type": "Other"
- },
- {
   "id": "pcevent-6069-5080",
   "type": "event",
   "kind": "event",
@@ -50,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -80,7 +53,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -109,7 +82,7 @@
   "club_code": "society-of-hispanic-professional-engineers",
   "url": "https://pennclubs.com/club/society-of-hispanic-professional-engineers",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "GBM"
  },
  {
@@ -136,7 +109,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -163,7 +136,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -190,7 +163,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -217,7 +190,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  },
  {
@@ -244,7 +217,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "event_type": "Other"
  }
 ]
