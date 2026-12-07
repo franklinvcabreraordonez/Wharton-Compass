@@ -12459,5 +12459,32 @@
     ],
     "summary": "Members connect the Penn Law community with Brazil, promote Brazilian culture, and discuss global legal issues.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "wharton-latino": {
+    "interests": [
+      "culture",
+      "finance",
+      "impact"
+    ],
+    "activities": [
+      "career_prep",
+      "social_events",
+      "volunteering"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "latino community",
+      "professional development",
+      "community service",
+      "career conference",
+      "wharton latino",
+      "business",
+      "networking"
+    ],
+    "summary": "Promotes the Latino community at Penn through professional development, social events, and community service initiatives like a career conference.",
+    "model": "gemini-3.5-flash-lite"
   }
 }

@@ -9184,5 +9184,24 @@
     "target_schools": [],
     "student_types": [],
     "website": null
+  },
+  "wharton-latino": {
+    "name": "Wharton Latino",
+    "description": "Wharton Latino is an undergraduate organization established with the purpose of promoting and bringing together the Latino community within the University of Pennsylvania. The club encourages a focus on professional, social, and community service initiatives by fostering them through the organization of various events, such as: our annual Valentine's Day Rose Sale, Career Conference, Freshman Dinner, among others. \nThe club currently counts with around 200+ active members, over 500 subscribers to the mailing list, and 25 sponsors.",
+    "how_to_get_involved": "",
+    "signature_events": "",
+    "category": null,
+    "classification": null,
+    "badges": [
+      "Wharton Council",
+      "Affinity Groups",
+      "Cultural/International",
+      "Identity-based Groups"
+    ],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "http://www.whartonlatino.org/"
   }
 }
