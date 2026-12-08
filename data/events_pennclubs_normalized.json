@@ -1,35 +1,5 @@
 [
  {
-  "id": "pcevent-6065-5055",
-  "type": "event",
-  "kind": "event",
-  "title": "15th & 16th Century European Dance Practice",
-  "summary": "Hosted by Creative Historical Arts Recreation Team at Penn. Learn reconstructions of dances from the 15th & 16th Centuries. Beginners welcome! No special clothing or equipment required.",
-  "interests": [
-   "arts",
-   "culture"
-  ],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-07T19:00:00-05:00",
-  "end": "2026-12-07T21:00:00-05:00",
-  "location": null,
-  "organizer": "Creative Historical Arts Recreation Team at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-07",
-  "event_type": "Other"
- },
- {
   "id": "pcevent-6079-5091",
   "type": "event",
   "kind": "meeting",
@@ -55,7 +25,7 @@
   "club_code": "society-of-hispanic-professional-engineers",
   "url": "https://pennclubs.com/club/society-of-hispanic-professional-engineers",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "GBM"
  },
  {
@@ -82,7 +52,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "Other"
  },
  {
@@ -109,7 +79,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "Other"
  },
  {
@@ -136,7 +106,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "Other"
  },
  {
@@ -163,7 +133,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "Other"
  },
  {
@@ -190,7 +160,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "event_type": "Other"
  }
 ]
