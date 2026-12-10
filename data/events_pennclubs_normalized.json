@@ -1,34 +1,5 @@
 [
  {
-  "id": "pcevent-6079-5091",
-  "type": "event",
-  "kind": "meeting",
-  "title": "SHPE Freshman Social Event",
-  "summary": "Hosted by Society of Hispanic Professional Engineers (SHPE). Are you a Freshman? Are you in STEM? Are you Latino/a? Join SHPE at our Freshman Social Event! Wind down and have fun during before finals and meet SHPE members, SHPE Board, and o",
-  "interests": [],
-  "activities": [
-   "social_events"
-  ],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-08T00:00:00-05:00",
-  "end": "2026-12-09T00:00:00-05:00",
-  "location": "[TBD]",
-  "organizer": "Society of Hispanic Professional Engineers (SHPE)",
-  "club_code": "society-of-hispanic-professional-engineers",
-  "url": "https://pennclubs.com/club/society-of-hispanic-professional-engineers",
-  "source": "pennclubs",
-  "updated": "2026-12-08",
-  "event_type": "GBM"
- },
- {
   "id": "pcevent-6067-5064",
   "type": "event",
   "kind": "event",
@@ -52,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "event_type": "Other"
  },
  {
@@ -79,7 +50,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "event_type": "Other"
  },
  {
@@ -106,7 +77,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "event_type": "Other"
  },
  {
@@ -133,7 +104,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "event_type": "Other"
  },
  {
@@ -160,7 +131,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "event_type": "Other"
  }
 ]
