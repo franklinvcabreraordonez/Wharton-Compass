@@ -1,32 +1,5 @@
 [
  {
-  "id": "pcevent-6067-5064",
-  "type": "event",
-  "kind": "event",
-  "title": "rideshare to rapier combat practice",
-  "summary": "Hosted by Creative Historical Arts Recreation Team at Penn. Come join us to play with swords! We're in Creighton Hall in the rear of The Reformation Lutheran Church (102 W. Rose Tree Rd., Media, PA 19063) Suggested Donation is $3. Please pa",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-09T18:00:00-05:00",
-  "end": "2026-12-09T21:00:00-05:00",
-  "location": "Media, PA",
-  "organizer": "Creative Historical Arts Recreation Team at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-10",
-  "event_type": "Other"
- },
- {
   "id": "pcevent-6068-5072",
   "type": "event",
   "kind": "event",
@@ -50,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "event_type": "Other"
  },
  {
@@ -77,7 +50,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "event_type": "Other"
  },
  {
@@ -104,7 +77,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "event_type": "Other"
  },
  {
@@ -131,7 +104,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "event_type": "Other"
  }
 ]
