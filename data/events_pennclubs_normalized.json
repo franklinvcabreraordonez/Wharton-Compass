@@ -23,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "event_type": "Other"
  },
  {
@@ -50,7 +50,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "event_type": "Other"
  },
  {
@@ -77,7 +77,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "event_type": "Other"
  },
  {
@@ -104,7 +104,34 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
+  "event_type": "Other"
+ },
+ {
+  "id": "pcevent-6081-5093",
+  "type": "event",
+  "kind": "event",
+  "title": "Spring 2027 Publication Launch Party!",
+  "summary": "Hosted by Sound Politicks. ",
+  "interests": [],
+  "activities": [],
+  "commitment": "unknown",
+  "beginner_friendly": "unknown",
+  "keywords": [],
+  "tags": [],
+  "category": null,
+  "is_wharton": false,
+  "accepting_members": false,
+  "member_count": 0,
+  "favorite_count": 0,
+  "start": "2027-03-26T15:00:00-04:00",
+  "end": "2027-03-26T16:00:00-04:00",
+  "location": "The Forum, PCPSE RM 250",
+  "organizer": "Sound Politicks",
+  "club_code": "sound-politicks",
+  "url": "https://pennclubs.com/club/sound-politicks",
+  "source": "pennclubs",
+  "updated": "2026-12-12",
   "event_type": "Other"
  }
 ]
