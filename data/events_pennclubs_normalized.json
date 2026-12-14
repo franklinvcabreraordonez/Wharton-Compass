@@ -1,59 +1,5 @@
 [
  {
-  "id": "pcevent-6068-5072",
-  "type": "event",
-  "kind": "event",
-  "title": "Thrown Weapons Practice (off campus)",
-  "summary": "Hosted by Creative Historical Arts Recreation Team at Penn. (walking distance from the Regional Rail) 320 North Ave, Secane, PA 19018, USA Open practice for anyone interested in thrown weapons: axes, knives, spears and plumbata. All are wel",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-13T10:00:00-05:00",
-  "end": "2026-12-13T12:00:00-05:00",
-  "location": null,
-  "organizer": "Creative Historical Arts Recreation Team at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-13",
-  "event_type": "Other"
- },
- {
-  "id": "pcevent-6069-5081",
-  "type": "event",
-  "kind": "event",
-  "title": "Target Archery Practice",
-  "summary": "Hosted by Creative Historical Arts Recreation Team at Penn. (walking distance from the Regional Rail) 320 North Ave, Secane, PA 19018, USA Open practice for anyone interested in archery. No experience is required, training can be provided a",
-  "interests": [],
-  "activities": [],
-  "commitment": "unknown",
-  "beginner_friendly": "unknown",
-  "keywords": [],
-  "tags": [],
-  "category": null,
-  "is_wharton": false,
-  "accepting_members": false,
-  "member_count": 0,
-  "favorite_count": 0,
-  "start": "2026-12-13T12:30:00-05:00",
-  "end": "2026-12-13T14:30:00-05:00",
-  "location": null,
-  "organizer": "Creative Historical Arts Recreation Team at Penn",
-  "club_code": "society-for-creative-anachronism",
-  "url": "https://pennclubs.com/club/society-for-creative-anachronism",
-  "source": "pennclubs",
-  "updated": "2026-12-13",
-  "event_type": "Other"
- },
- {
   "id": "pcevent-6068-5073",
   "type": "event",
   "kind": "event",
@@ -77,7 +23,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "event_type": "Other"
  },
  {
@@ -104,7 +50,7 @@
   "club_code": "society-for-creative-anachronism",
   "url": "https://pennclubs.com/club/society-for-creative-anachronism",
   "source": "pennclubs",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "event_type": "Other"
  },
  {
@@ -131,7 +77,7 @@
   "club_code": "sound-politicks",
   "url": "https://pennclubs.com/club/sound-politicks",
   "source": "pennclubs",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "event_type": "Other"
  }
 ]
