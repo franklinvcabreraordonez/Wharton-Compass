@@ -12486,5 +12486,31 @@
     ],
     "summary": "Promotes the Latino community at Penn through professional development, social events, and community service initiatives like a career conference.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "pennclubh2o": {
+    "interests": [
+      "climate",
+      "science",
+      "impact"
+    ],
+    "activities": [
+      "volunteering",
+      "learning_workshops",
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "yes",
+    "beginner_evidence": "no background in water or engineering is required",
+    "keywords": [
+      "water",
+      "sustainability",
+      "environmental",
+      "community service",
+      "philadelphia partners",
+      "conservation"
+    ],
+    "summary": "Members engage in community service, education, and discussions about global water challenges, sustainability, and AI.",
+    "model": "gemini-3.5-flash-lite"
   }
 }

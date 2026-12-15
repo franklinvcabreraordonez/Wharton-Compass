@@ -9203,5 +9203,19 @@
     "target_schools": [],
     "student_types": [],
     "website": "http://www.whartonlatino.org/"
+  },
+  "pennclubh2o": {
+    "name": "H2O: The Water Club at Penn",
+    "description": "H2O: The Water Club at Penn is an interdisciplinary organization dedicated to humanity's most precious resource, water. Through education, action, and community involvement, club members are committed to spreading knowledge and appreciation about the many roles of water in our lives, and inspiring change to help solve global water challenges. Through the network provided by this club, we hope to create connections between students, faculty, industry experts, and the local community to prepare members to be future leaders in their own communities and in the water and sustainability sectors as a whole.",
+    "how_to_get_involved": "H2O is open to students from all schools and degree programs, and no background in water or engineering is required. Join us for community service projects with local Philadelphia partners and conversations about the future of water and AI. Apply through PennClubs or reach out to our leadership team at the PennClubH2O email to get involved!",
+    "signature_events": "",
+    "category": "CIVIC ENGAGEMENT & COMMUNITY SERVICE",
+    "classification": "Undergraduate open",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "https://watercenter.sas.upenn.edu/student/opportunities/pennclubh2o"
   }
 }
