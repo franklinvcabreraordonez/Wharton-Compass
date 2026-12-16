@@ -380,7 +380,7 @@
     "code": "penn-public-policy-consulting",
     "email": "Hidden",
     "enables_subscription": true,
-    "favorite_count": 480,
+    "favorite_count": 481,
     "founded": "2017-09-15",
     "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/3ae94bc07ff744b3b2dc27ce66adeabb.png",
     "is_favorite": false,
@@ -2133,7 +2133,7 @@
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": true,
-    "membership_count": 393,
+    "membership_count": 394,
     "recruiting_cycle": 4,
     "name": "Wharton Undergraduate Finance Club",
     "size": 3,
@@ -2620,7 +2620,7 @@
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": false,
-    "membership_count": 257,
+    "membership_count": 258,
     "recruiting_cycle": 5,
     "name": "Cheese Club at Penn",
     "size": 4,
@@ -3457,19 +3457,23 @@
     "code": "university-of-pennsylvania-chamber-and-symphony-orchestras",
     "email": "Hidden",
     "enables_subscription": true,
-    "favorite_count": 148,
+    "favorite_count": 162,
     "founded": "1878-01-01",
     "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/university-of-pennsylvania-chamber-and-symphony-orchestras.png",
     "is_favorite": false,
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": false,
-    "membership_count": 33,
+    "membership_count": 39,
     "recruiting_cycle": 4,
-    "name": "Penn Symphony Orchestra",
+    "name": "Symphony Orchestra Student Board",
     "size": 4,
-    "subtitle": "The Penn Symphony Orchestra was founded in 1878 and is comprised of musicians from throughout the University community, primarily non-music majors.",
+    "subtitle": "The Symphony Orchestra Student Board is composed of student musicians of the Penn Symphony Orchestra (PSO).",
     "tags": [
+      {
+        "id": 39,
+        "name": "Arts"
+      },
       {
         "id": 12,
         "name": "Music"
@@ -3477,10 +3481,6 @@
       {
         "id": 28,
         "name": "Performing Arts"
-      },
-      {
-        "id": 39,
-        "name": "Arts"
       }
     ]
   },
@@ -8158,7 +8158,7 @@
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": true,
-    "membership_count": 61,
+    "membership_count": 62,
     "recruiting_cycle": 4,
     "name": "Wharton Undergraduate Growth Equity",
     "size": 2,
@@ -10845,15 +10845,23 @@
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": false,
-    "membership_count": 31,
+    "membership_count": 36,
     "recruiting_cycle": 4,
-    "name": "College Republicans",
+    "name": "Republican Club at Penn",
     "size": 4,
     "subtitle": "Est. 1892",
     "tags": [
       {
+        "id": 66,
+        "name": "Politics"
+      },
+      {
         "id": 3,
         "name": "Social"
+      },
+      {
+        "id": 69,
+        "name": "Advocacy"
       },
       {
         "id": 17,
@@ -10874,14 +10882,6 @@
       {
         "id": 60,
         "name": "Community Service"
-      },
-      {
-        "id": 66,
-        "name": "Politics"
-      },
-      {
-        "id": 69,
-        "name": "Advocacy"
       }
     ]
   },
@@ -14175,19 +14175,39 @@
     "code": "wharton-latino",
     "email": "Hidden",
     "enables_subscription": true,
-    "favorite_count": 95,
+    "favorite_count": 154,
     "founded": null,
     "image_url": "https://s3.amazonaws.com/penn.clubs/clubs_small/6f71286092c44c4785bd17c01ade5cdb.png",
     "is_favorite": false,
     "is_member": false,
     "is_subscribe": false,
     "is_wharton": true,
-    "membership_count": 179,
+    "membership_count": 308,
     "recruiting_cycle": 4,
     "name": "Wharton Latino",
     "size": 4,
     "subtitle": "The home of the Latin American community at the University of Pennsylvania.",
     "tags": [
+      {
+        "id": 64,
+        "name": "Cultural"
+      },
+      {
+        "id": 20,
+        "name": "Mentorship"
+      },
+      {
+        "id": 52,
+        "name": "Charity"
+      },
+      {
+        "id": 24,
+        "name": "Business"
+      },
+      {
+        "id": 68,
+        "name": "Recreation"
+      },
       {
         "id": 9,
         "name": "Consulting"
@@ -14201,32 +14221,12 @@
         "name": "Civic engagement"
       },
       {
-        "id": 20,
-        "name": "Mentorship"
-      },
-      {
         "id": 23,
         "name": "Global affairs"
       },
       {
-        "id": 24,
-        "name": "Business"
-      },
-      {
-        "id": 52,
-        "name": "Charity"
-      },
-      {
         "id": 60,
         "name": "Community Service"
-      },
-      {
-        "id": 64,
-        "name": "Cultural"
-      },
-      {
-        "id": 68,
-        "name": "Recreation"
       }
     ]
   },
