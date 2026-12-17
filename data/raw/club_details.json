@@ -9217,5 +9217,47 @@
     "target_schools": [],
     "student_types": [],
     "website": "https://watercenter.sas.upenn.edu/student/opportunities/pennclubh2o"
+  },
+  "penn-carey-law-international-arbitration-association": {
+    "name": "Penn Carey Law International Arbitration Association (PCLIAA)",
+    "description": "The Penn Carey Law International Arbitration Association (PCLIAA) is dedicated to advancing the study, understanding, and practice of international arbitration and cross-border dispute resolution. Through events, research, and networking, PCLIAA bridges academic learning with professional practice and fosters a dynamic network of future arbitration practitioners.",
+    "how_to_get_involved": "Please reach out to pennlawiaa@gmail.com!",
+    "signature_events": "",
+    "category": "ACADEMIC & PRE-PROFESSIONAL",
+    "classification": "Graduate",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "https://www.law.upenn.edu/live/profiles/706-penn-carey-law-international-arbitration"
+  },
+  "student-national-dental-association": {
+    "name": "Student National Dental Association",
+    "description": "The Student National Dental Association (SNDA) has had a longstanding goal of over 50 years to promote, aid and support the academic and social environment of minority students. \nSNDA strives to establish opportunities for its members to develop stronger alliances amongst one another while developing a sense of community, aiding in the advancement of minority students within the field of dentistry.",
+    "how_to_get_involved": "Contact us at upennsnda@gmail.com",
+    "signature_events": "",
+    "category": null,
+    "classification": null,
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": null
+  },
+  "asla-penn": {
+    "name": "American Society of Landscape Architects ASLA University of Pennsylvania Chapter",
+    "description": "ASLA University of Pennsylvania Student Chapter supports the establishment of a professional network before graduation, in an effort to close the gap between school and professional practice. The club also prioritizes connecting students across cohorts via participation in workshops and industry tours.",
+    "how_to_get_involved": "",
+    "signature_events": "",
+    "category": "ACADEMIC & PRE-PROFESSIONAL",
+    "classification": "Graduate",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": null
   }
 }

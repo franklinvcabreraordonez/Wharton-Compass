@@ -12512,5 +12512,74 @@
     ],
     "summary": "Members engage in community service, education, and discussions about global water challenges, sustainability, and AI.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "penn-carey-law-international-arbitration-association": {
+    "interests": [
+      "policy"
+    ],
+    "activities": [
+      "career_prep",
+      "research"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "international arbitration",
+      "dispute resolution",
+      "law",
+      "cross-border dispute",
+      "arbitration practitioners"
+    ],
+    "summary": "Members advance the study, understanding, and practice of international arbitration and cross-border dispute resolution through events, research, and networking.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "student-national-dental-association": {
+    "interests": [
+      "health",
+      "impact",
+      "culture"
+    ],
+    "activities": [
+      "mentorship",
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "dentistry",
+      "dental",
+      "minority students",
+      "academic support",
+      "community"
+    ],
+    "summary": "Promotes and supports the academic and social environment of minority students interested in dentistry while building community alliances.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "asla-penn": {
+    "interests": [
+      "climate",
+      "arts"
+    ],
+    "activities": [
+      "career_prep",
+      "learning_workshops"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "landscape architecture",
+      "professional network",
+      "industry tours",
+      "workshops",
+      "cohorts"
+    ],
+    "summary": "Builds a professional network, connects students across cohorts, and participates in workshops and industry tours.",
+    "model": "gemini-3.5-flash-lite"
   }
 }
