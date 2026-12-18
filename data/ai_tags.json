@@ -12581,5 +12581,53 @@
     ],
     "summary": "Builds a professional network, connects students across cohorts, and participates in workshops and industry tours.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "lambda-grads": {
+    "interests": [
+      "policy",
+      "culture"
+    ],
+    "activities": [
+      "advocacy",
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "lambda grads",
+      "lgbtq+",
+      "graduate students",
+      "advocacy",
+      "umbrella organization",
+      "penn graduate schools"
+    ],
+    "summary": "Lambda Grads represents and supports LGBTQ+ graduate and professional students across Penn's twelve schools through communication and advocacy.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "doublespeak": {
+    "interests": [
+      "arts",
+      "writing",
+      "culture"
+    ],
+    "activities": [
+      "building_projects"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "translation",
+      "magazine",
+      "journal",
+      "poets",
+      "writers",
+      "languages"
+    ],
+    "summary": "Members publish a translation magazine featuring interpretations of work by poets and writers worldwide.",
+    "model": "gemini-3.5-flash-lite"
   }
 }

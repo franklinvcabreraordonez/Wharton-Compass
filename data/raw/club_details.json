@@ -9259,5 +9259,40 @@
     "target_schools": [],
     "student_types": [],
     "website": null
+  },
+  "lambda-grads": {
+    "name": "Lambda Grads",
+    "description": "Lambda Grads is dedicated to representing students at Penn by facilitating communication, collaboration, and support across our twelve graduate and professional schools.",
+    "how_to_get_involved": "Follow us on Instagram for the most up-to-date information on events and advocacy initiatives!",
+    "signature_events": "",
+    "category": "POLITICAL & ADVOCACY",
+    "classification": "Graduate",
+    "badges": [],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": null
+  },
+  "doublespeak": {
+    "name": "DoubleSpeak Translation Magazine",
+    "description": "DoubleSpeak is the University of Pennsylvania's journal on and of translation, run by undergraduates at the university. It is one of the only university-based translation magazines in the United States. Here at DoubleSpeak, we strive to represent and celebrate a number of different languages, countries, and cultures by publishing interpretations of the work of poets and writers across centuries and around the world.",
+    "how_to_get_involved": "Please contact us at staff@doublespeakmagazine.org if interested!",
+    "signature_events": "",
+    "category": "MEDIA & PUBLICATION",
+    "classification": "Undergraduate",
+    "badges": [
+      "PubCo",
+      "Media/Publications",
+      "SAC",
+      "Publications",
+      "Media/Publication",
+      "Media/Publication"
+    ],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "https://www.doublespeakmagazine.org/index.html"
   }
 }
