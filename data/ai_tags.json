@@ -12629,5 +12629,28 @@
     ],
     "summary": "Members publish a translation magazine featuring interpretations of work by poets and writers worldwide.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "dems-penn": {
+    "interests": [
+      "policy",
+      "impact"
+    ],
+    "activities": [
+      "advocacy",
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "politics",
+      "advocacy",
+      "civic engagement",
+      "public speaking",
+      "progressive values"
+    ],
+    "summary": "Members promote progressive political values through speaker events, tabling, and voter contact.",
+    "model": "gemini-3.5-flash-lite"
   }
 }

@@ -9294,5 +9294,25 @@
     "target_schools": [],
     "student_types": [],
     "website": "https://www.doublespeakmagazine.org/index.html"
+  },
+  "dems-penn": {
+    "name": "Democrats at Penn",
+    "description": "The largest political club on the University of Pennsylvania’s campus, Democrats at Penn is a student-run organization open to all members of the Penn community – undergraduate and graduate alike. Our mission is to promote progressive political values on and off campus through dialogue and action. Democrats at Penn seeks to engage and inform students across campus through regular speaker events, tabling on Locust Walk, and direct voter contact. Whether you are interested in learning more about progressive issues or want to help inform more people about the issues you are passionate about, Dems at Penn is the place for you!",
+    "how_to_get_involved": "Everyone is welcome year-round! Join our GroupMe to keep up with our events.",
+    "signature_events": "",
+    "category": "POLITICAL & ADVOCACY",
+    "classification": "Undergraduate open",
+    "badges": [
+      "Political/Advocacy",
+      "SAC",
+      "Political/Advocacy",
+      "Political/Advocacy",
+      "Political/Advocacy"
+    ],
+    "target_majors": [],
+    "target_years": [],
+    "target_schools": [],
+    "student_types": [],
+    "website": "http://penndems.org/"
   }
 }
