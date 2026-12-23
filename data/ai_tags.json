@@ -12652,5 +12652,28 @@
     ],
     "summary": "Members promote progressive political values through speaker events, tabling, and voter contact.",
     "model": "gemini-3.5-flash-lite"
+  },
+  "monolith": {
+    "interests": [
+      "arts",
+      "culture"
+    ],
+    "activities": [
+      "performance",
+      "social_events"
+    ],
+    "commitment": "unknown",
+    "commitment_evidence": null,
+    "beginner_friendly": "unknown",
+    "beginner_evidence": null,
+    "keywords": [
+      "black visual arts",
+      "art gallery",
+      "arts market",
+      "visual artists",
+      "exhibitions"
+    ],
+    "summary": "Members orchestrate art exhibitions and showcase visual arts by Black creatives, hosting an annual Arts Market and feedback sessions.",
+    "model": "gemini-3.5-flash-lite"
   }
 }
